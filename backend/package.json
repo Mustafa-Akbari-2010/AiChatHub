@@ -1,0 +1,35 @@
+{
+  "name": "final_node_js_project",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "server": "nodemon server.js",
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "check": "node --check server.js",
+    "migrate:feedback": "node ./scripts/migrateFeedback.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "chalk": "^5.6.2",
+    "cors": "^2.8.6",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.3.1",
+    "express-rate-limit": "^7.4.1",
+    "express": "^5.2.1",
+    "helmet": "^8.0.0",
+    "inquirer": "^13.2.4",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.1.0",
+    "nodemailer": "^6.10.0",
+    "pg": "^8.20.0"
+  },
+  "devDependencies": {
+    "@types/multer": "^2.0.0",
+    "nodemon": "^3.1.11"
+  }
+}
